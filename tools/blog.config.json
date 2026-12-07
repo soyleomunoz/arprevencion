@@ -81,5 +81,7 @@
       ]
     ],
     "titulo_blog": "Blog de prevención de riesgos"
-  }
+  },
+  "nombre_html": "<span style=\"color:#F28C28\">AR</span><span style=\"color:#1E3A5F\"> Prevención</span>",
+  "creditos_html": "Hecho con <span style=\"font-size:.8em\">💙</span> en Santiago, Chile · Desarrollado por <a href=\"https://gestixpro.cl/\" target=\"_blank\" rel=\"noopener\" style=\"color:#050d1f;font-weight:inherit;text-decoration:none\">Gestix<span style=\"color:#00c2e0\">Pro</span></a>"
 }
